@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.added {
+  background-color: #43d543;
+}
+
+.removed {
+  background-color: #f45f5f;
+}
